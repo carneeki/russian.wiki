@@ -4,7 +4,7 @@ These lessons will be handy before starting the journey to the first castle.
 
 ## Castle 1
 
-1. [[Alphabet|wiki/castle_1/00_alphabet]]
+1. [[Alphabet|00_alphabet]]
 1. Basics 1
 1. Phrases 1
 1. Basics 2
