@@ -1,4 +1,4 @@
-# Meeds
+# Needs
 
 There are multiple of forms for "needing" something, the correct form
 depends on what is needed.
