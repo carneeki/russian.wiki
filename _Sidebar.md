@@ -1,6 +1,25 @@
-# Pre-Lessons
+# Sidebar
 
-These lessons will be handy before starting the journey to the first castle.
+## Pre-Lessons
+
+Reading these notes before starting the journey to the first castle, and
+probably handy along the way to the second castle too, as well as understanding
+the language nerds in the forum that struggle to relate to non-language nerds.
+
+You'll understand them pretty quickly though, it can just be a little rough
+not knowing what some of the words mean, and can be hard finding easy to
+understand definitions when you're in a hurry.
+
+1. [[Noun Cases]]
+1. [[Noun Genders]]
+
+## Misc Lessons
+
+These are lessons that may be handy as a reference along the way or may
+be integrated into notes for future lessons
+
+1. [[Needs]]
+1. [[Verbs]]
 
 ## Castle 1
 
