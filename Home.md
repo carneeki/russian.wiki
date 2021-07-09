@@ -37,7 +37,7 @@ arbitrary checkpoints to encourage continuing.
 * 5 - Genitive 1
 * 4 - Poss&Gend. - Possessive & Gender
 
-### Casle 2
+### Castle 2
 
 * 1 - Partive
 * 4 - Accusative
@@ -138,6 +138,6 @@ Under the following terms:
 * ShareAlike - If you remix, transform, or build upon the material, you
   must distribute your contributions under the same license as the
   original
-*No additional restrictions - You may not apply legal terms or
+* No additional restrictions - You may not apply legal terms or
   technological measures that legally restric others from doing anything
   the license permits.
