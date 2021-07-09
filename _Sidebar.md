@@ -4,16 +4,16 @@ These lessons will be handy before starting the journey to the first castle.
 
 ## Castle 1
 
-1. [[Alphabet|Alphabet]]
-1. [[Basics 1|Basics 1]]
+1. [[Alphabet]]
+1. [[Basics 1]]
 1. [[Phrases 1]]
-1. [[Basics 2|03_basics_2]]
-1. [[Phrases 2|04_phrases_2]]
-1. [[Plurals|05_plurals]]
-1. [[Where|06_where]]
-1. [[Animals 1|07_animals_1]]
-1. [[Genitive 1|08_genitive_1]]
-1. [[Poss&Gend. - Possessive & Gender|09_possessive]]
+1. [[Basics 2]]
+1. [[Phrases 2]]
+1. [[Plurals]]
+1. [[Where]]
+1. [[Animals 1]]
+1. [[Genitive 1]]
+1. [[Poss&Gend. - Possessive & Gender|Possessive]]
 
 ## Casle 2
 
