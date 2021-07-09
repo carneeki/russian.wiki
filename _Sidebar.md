@@ -6,7 +6,7 @@ These lessons will be handy before starting the journey to the first castle.
 
 1. [[Alphabet|Alphabet]]
 1. [[Basics 1|Basics 1]]
-1. [[Phrases 1|02_phrases_1]]
+1. [[Phrases 1]]
 1. [[Basics 2|03_basics_2]]
 1. [[Phrases 2|04_phrases_2]]
 1. [[Plurals|05_plurals]]
